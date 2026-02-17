@@ -1,0 +1,13 @@
+﻿{
+  "compilerOptions": {
+    "target": "ES2019",
+    "module": "ESNext",
+    "lib": ["ES2019", "DOM"],
+    "strict": false,
+    "noImplicitAny": false,
+    "strictNullChecks": false,
+    "skipLibCheck": true,
+    "outDir": "./src"
+  },
+  "include": ["src/**/*.ts"]
+}
